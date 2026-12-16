@@ -4,7 +4,15 @@ title: "Boletim 028 — A Água que Sela"
 date: 2026-12-15
 author: Bruno Duarte da Silveira
 tags: [agua, bruce-lee, miyagi, vassoura, jeremias, enoque, sincretismo, revisao-humana]
+image: /assets/img/boletim-028-a-agua-que-sela.png
 description: "O 027 coube num copo. Este segue a água que sobrou dele: a que fura a pedra, a que respeita a areia, e a vassoura que vem depois do prato quebrado."
+---
+
+![Amanhecer na praia: as ondas param na areia, uma pedra com a cavidade gasta pela água, um copo d'água e uma vassoura de palha encostada num poste]({{ '/assets/img/boletim-028-a-agua-que-sela.png' | relative_url }})
+
+*Ilustração gerada com IA a partir de um prompt escrito para o boletim. Figura,
+não fotografia.*
+
 ---
 
 *O Boletim 027 coube num copo. O mar obedecia à areia, e o homem, não. Este
